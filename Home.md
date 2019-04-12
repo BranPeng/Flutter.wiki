@@ -22,3 +22,5 @@ Welcome to the Flutter wiki!
 [两个星期，用Flutter撸个APP](https://www.cnblogs.com/game-over/p/9998392.html)
 
 [一个完整的Flutter APP项目](https://www.jianshu.com/p/4230654a101c?tdsourcetag=s_pctim_aiomsg)
+
+[Dart2 中文文档](https://www.kancloud.cn/marswill/dark2_document/709087)
