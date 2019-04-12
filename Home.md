@@ -4,3 +4,17 @@ Welcome to the Flutter wiki!
 [Flutter Widgets入门（一）：MaterialApp 和 Scaffold](https://www.jianshu.com/p/4abf2f0e941e)
 
 [Flutter 实现原理及在马蜂窝的跨平台开发实践](http://www.cocoachina.com/ios/20190328/26677.html)
+
+[Flutter中文网](https://flutterchina.club/)
+
+[Dart 中文社区](https://www.dart-china.org/) 
+
+[Dart 中文网](http://dart.goodev.org/)
+
+[Dart2中文文档](https://www.kancloud.cn/marswill/dark2_document/709087)
+
+[Dart 英文版](https://www.dartlang.org/guides/language/language-tour?from=yoytang.com)
+
+[Flutter与Dart 入门](https://www.cnblogs.com/xiaoqi/p/flutter-and-dart-study-1.html)
+
+[Flutter: Dart快速掌握先](https://blog.csdn.net/ouyangtianhan/article/details/85040542)
