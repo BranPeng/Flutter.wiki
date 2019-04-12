@@ -24,3 +24,5 @@ Welcome to the Flutter wiki!
 [一个完整的Flutter APP项目](https://www.jianshu.com/p/4230654a101c?tdsourcetag=s_pctim_aiomsg)
 
 [Dart2 中文文档](https://www.kancloud.cn/marswill/dark2_document/709087)
+
+[Dart样式指南](https://www.dartlang.org/guides/language/effective-dart/style)
