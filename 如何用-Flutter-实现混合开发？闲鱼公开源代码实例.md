@@ -5,7 +5,7 @@
 所以在 Native App 进行渐进式迁移是 Flutter 技术在现有 Native App 进行应用的稳健型方式。
 ```
 
-![](https://yqfile.alicdn.com/8fccefd3ffa9ea0274c088c8287af4b2e5f9047a.png)
+![](https://github.com/BranPeng/Flutter/blob/master/guide.png)
 
 ```
 阿里妹导读：
