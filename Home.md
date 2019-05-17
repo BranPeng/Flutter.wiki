@@ -26,3 +26,7 @@ Welcome to the Flutter wiki!
 [Dart2 中文文档](https://www.kancloud.cn/marswill/dark2_document/709087)
 
 [Dart样式指南](https://www.dartlang.org/guides/language/effective-dart/style)
+
+[React Native vs.Flutter 评测](https://cloud.tencent.com/developer/news/241970)
+
+[《Flutter实战》电子书](https://book.flutterchina.club/)
