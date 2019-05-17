@@ -30,3 +30,5 @@ Welcome to the Flutter wiki!
 [React Native vs.Flutter 评测](https://cloud.tencent.com/developer/news/241970)
 
 [《Flutter实战》电子书](https://book.flutterchina.club/)
+
+[两个星期，用Flutter撸个APP](https://www.cnblogs.com/game-over/p/9998392.html)
