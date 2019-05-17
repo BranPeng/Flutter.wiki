@@ -26,7 +26,7 @@
 
 如在 pop 的过程当中，可能会把 Flutter 官方的 Dialog 进行误杀。而且基于栈的操作我们依赖对 Flutter 框架的一个属性修改，这让这个方案具有了侵入性的特点。
 
-![](https://yqfile.alicdn.com/1f6d6716c69feb06f7c0da1b272f4ff0c8e85db3.png)
+![](https://github.com/BranPeng/Flutter/blob/master/compared.png)
 
 ### 新一代混合技术方案 FlutterBoost
 
@@ -46,7 +46,7 @@
 
 **主要概念**
 
-![](https://yqfile.alicdn.com/35cb2726de9db3ea778927cb5e9ff10759f730ac.png)
+![](https://github.com/BranPeng/Flutter/blob/master/architecture.png)
 
 **Native 层概念**
 
