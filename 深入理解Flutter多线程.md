@@ -184,5 +184,7 @@ Future sendReceive(SendPort sendPort, String url) {
 
 正如其名，`Embedder`是一个嵌入层，将`Flutter`嵌入到各个平台上。`Embedder`负责范围包括原生平台插件、线程管理、事件循环等。
 
-  ![](https://github.com/BranPeng/Flutter/blob/master/Flutter_Embedder.png)
+  ![](https://github.com/BranPeng/Flutter/blob/master/Flutter_%20Embedder.jpg)
+
+`Embedder`中存在四个`Runner`，四个`Runner`分别如下。其中每个`Flutter Engine`各自对应一个`UI Runner`、`GPU Runner`、`IO Runner`，但所有`Engine`共享一个`Platform Runner`。
 
