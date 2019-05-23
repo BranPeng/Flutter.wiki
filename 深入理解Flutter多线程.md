@@ -188,3 +188,19 @@ Future sendReceive(SendPort sendPort, String url) {
 
 `Embedder`中存在四个`Runner`，四个`Runner`分别如下。其中每个`Flutter Engine`各自对应一个`UI Runner`、`GPU Runner`、`IO Runner`，但所有`Engine`共享一个`Platform Runner`。
 
+  ![](https://github.com/BranPeng/Flutter/blob/master/Flutter_isolate1.jpg)
+
+`Runner`和`isolate`并不是一码事，彼此相互独立。以iOS平台为例，`Runner`的实现就是`CFRunLoop`，以一个事件循环的方式不断处理任务。并且`Runner`不只处理`Engine`的任务，还有`Native Plugin`带来的原生平台的任务。而`isolate`则由`Dart VM`进行管理，和原生平台线程并无关系。
+
+**Platform Runner**
+
+`Platform Runner`和iOS平台的`Main Thread`非常相似，在`Flutter`中除耗时操作外，所有任务都应该放在`Platform`中，`Flutter`中的很多API并不是线程安全的，放在其他线程中可能会导致一些bug。
+
+但例如IO之类的耗时操作，应该放在其他线程中完成，否则会影响`Platform`的正常执行，甚至于被`watchdog`干掉。但需要注意的是，由于`Embedder Runner`的机制，`Platform`被阻塞后并不会导致页面卡顿。
+
+不只是`Flutter Engine`的代码在`Platform`中执行，`Native Plugin`的任务也会派发到`Platform`中执行。实际上，在原生侧的代码运行在`Platform Runner`中，而`Flutter`侧的代码运行在`Root Isolate`中，如果在`Platform`中执行耗时代码，则会卡原生平台的主线程。
+
+作者：刘小壮
+链接：https://www.jianshu.com/p/54da18ed1a9e
+来源：简书
+简书著作权归作者所有，任何形式的转载都请联系作者获得授权并注明出处。
