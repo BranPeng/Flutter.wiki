@@ -200,7 +200,25 @@ Future sendReceive(SendPort sendPort, String url) {
 
 不只是`Flutter Engine`的代码在`Platform`中执行，`Native Plugin`的任务也会派发到`Platform`中执行。实际上，在原生侧的代码运行在`Platform Runner`中，而`Flutter`侧的代码运行在`Root Isolate`中，如果在`Platform`中执行耗时代码，则会卡原生平台的主线程。
 
-作者：刘小壮
-链接：https://www.jianshu.com/p/54da18ed1a9e
-来源：简书
-简书著作权归作者所有，任何形式的转载都请联系作者获得授权并注明出处。
+**UI Runner**
+
+`UI Runner`负责为`Flutter Engine`执行`Root Isolate`的代码，除此之外，也处理来自`Native Plugin`的任务。`Root Isolate`为了处理自身事件，绑定了很多函数方法。程序启动时，`Flutter Engine`会为`Root`绑定`UI Runner`的处理函数，使`Root Isolate`具备提交渲染帧的能力。
+
+当`Root Isolate`向`Engine`提交一次渲染帧时，`Engine`会等待下次`vsync`，当下次`vsync`到来时，由`Root Isolate`对`Widgets`进行布局操作，并生成页面的显示信息的描述，并将信息交给Engine去处理。
+
+由于对`widgets`进行`layout`并生成`layer tree`是`UI Runner`进行的，如果在`UI Runner`中进行大量耗时处理，会影响页面的显示，所以应该将耗时操作交给其他`isolate`处理，例如来自`Native Plugin`的事件。
+
+  ![](https://github.com/BranPeng/Flutter/blob/master/Flutter_isolate2.jpg)
+
+**GPU Runner**
+
+`GPU Runner`并不直接负责渲染操作，其负责`GPU`相关的管理和调度。当`layer tree`信息到来时，`GPU Runner`将其提交给指定的渲染平台，渲染平台是`Skia`配置的，不同平台可能有不同的实现。
+
+`GPU Runner`相对比较独立，除了`Embedder`外其他线程均不可向其提交渲染信息。
+
+  ![](https://github.com/BranPeng/Flutter/blob/master/Flutter_isolate3.jpg)
+
+**IO Runner**
+
+一些`GPU Runner`中比较耗时的操作，就放在`IO Runner`中进行处理，例如图片读取、解压、渲染等操作。但是只有`GPU Runner`才能对`GPU`提交渲染信息，为了保证`IO Runner`也具备这个能力，所以`IO Runner`会引用`GPU Runner`的`context`，这样就具备向GPU提交渲染信息的能力。
+
