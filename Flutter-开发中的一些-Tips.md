@@ -11,3 +11,4 @@ A RenderFlex overflowed by 22 pixels on the bottom.
 
 导致的原因就是在水平或者垂直方向上的内容超过了父部件的大小。一般来说我们的页面不存在这样的问题，因为根据页面的设计，事先可以预料到是否超出。不过要注意到有输入法弹出的页面。比如我下面的这个例子：
 
+![](https://github.com/BranPeng/Flutter/blob/master/FlutterTips/tips.png)
