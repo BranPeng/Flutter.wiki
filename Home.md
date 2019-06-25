@@ -45,3 +45,14 @@ Welcome to the Flutter wiki!
 
 [flutter-examples](https://github.com/nisrulz/flutter-examples)
 
+[Flutter Lottie动画](https://www.jianshu.com/p/5f9ac5e5157f)
+
+[Flutter 动画效果](https://www.jianshu.com/p/f233c11ddb6c)
+
+[flutter-go](https://github.com/alibaba/flutter-go)
+
+[FlutterScreens](https://github.com/samarthagarwal/FlutterScreens)
+
+[Video Player plugin for Flutter](https://github.com/flutter/plugins/tree/master/packages/video_player)
+
+[plugins](https://github.com/flutter/plugins)
