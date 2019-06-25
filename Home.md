@@ -34,3 +34,5 @@ Welcome to the Flutter wiki!
 [两个星期，用Flutter撸个APP](https://www.cnblogs.com/game-over/p/9998392.html)
 
 [一行命令，将 JSON 文件转成 Dart 类](http://www.cocoachina.com/articles/27067)
+
+[你知道哪些iPhone投屏到Mac上的方法？](https://www.jianshu.com/p/6ae7aa1627e1)
