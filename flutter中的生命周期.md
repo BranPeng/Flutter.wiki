@@ -88,7 +88,9 @@ void _updateTabController() {
 
 #### dispose
 
+```
 /// Called when this object is removed from the tree permanently.
+```
 
 一旦到这个阶段，组件就要被销毁了，这个函数一般会移除监听，清理环境。
 
