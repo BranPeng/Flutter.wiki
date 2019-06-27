@@ -24,12 +24,13 @@ Flutter生命周期可以分为3个阶段：
 
   同其它高级语言， 只执行一次；
 
-
+ 
 
 * initState：
 
   插入到渲染树时调用，只执行一次。（类似Android Fragment的onCreateView函数）
 
+ 
 
 
 * didChangeDependencies：
