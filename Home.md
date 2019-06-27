@@ -58,3 +58,17 @@ Welcome to the Flutter wiki!
 [plugins](https://github.com/flutter/plugins)
 
 [Flutter豆瓣客户端](https://github.com/kaina404/FlutterDouBan)
+
+[GSYGithubAppFlutter](https://github.com/CarGuo/GSYGithubAppFlutter)
+
+[Flutter-learning](https://github.com/AweiLoveAndroid/Flutter-learning)
+
+[flutter_wanandroid](https://github.com/Sky24n/flutter_wanandroid)
+
+[flutter-examples](https://github.com/nisrulz/flutter-examples)
+
+[HistoryOfEverything](https://github.com/2d-inc/HistoryOfEverything)
+
+[flutter-in-action](https://github.com/flutterchina/flutter-in-action)
+
+[flutter_architecture_samples](https://github.com/brianegan/flutter_architecture_samples)
