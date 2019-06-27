@@ -56,3 +56,5 @@ Welcome to the Flutter wiki!
 [Video Player plugin for Flutter](https://github.com/flutter/plugins/tree/master/packages/video_player)
 
 [plugins](https://github.com/flutter/plugins)
+
+[Flutter豆瓣客户端](https://github.com/kaina404/FlutterDouBan)
