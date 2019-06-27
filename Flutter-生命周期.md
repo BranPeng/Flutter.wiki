@@ -64,3 +64,67 @@ Flutter生命周期可以分为3个阶段：
   点击闪电会执行，只用于调试时的hot reload。 release版本不会执行该函数。
 
 
+常见业务场景：
+
+Widget A打开Widget B： Navigator.push(B)
+
+B构造函数--->B initState--->B didChangeDependencies--->B build--->A deactive--->A didChangeDependencies.
+
+ 
+
+Widget B退出： Navigator.pop
+
+A deactive--->A didChangeDependencies--->A build--->B deactive--->B dispose
+
+ 
+
+可以看出， Flutter打开、关闭Widget时跟安卓、iOS的时序一样， 都是先处理即将显示的界面。
+
+activity生命周期和Flutter对应关系：
+
+Flutter提供了WidgetsBindingObserver来监听AppLifecycleState， 而AppLifecycleState有4种状态：
+
+1、 resumed 界面可见， 同安卓的onResume。
+
+2、inactive界面退到后台或弹出对话框情况下， 即失去了焦点但仍可以执行drawframe回调；同安卓的onPause；
+
+3、paused应用挂起，比如退到后台，失去了焦点且不会收到drawframe回调；同安卓的onStop；
+
+4、suspending， iOS中没用，安卓里就是挂起，不会再执行drawframe回调；
+
+ 
+
+下面是生命周期： 
+
+1、初次打开widget时，不执行AppLifecycleState的回调；
+
+2、按home键或Power键， AppLifecycleState inactive---->AppLifecycleState pause
+
+3、从后台到前台：AppLifecycleState inactive--->ApplifecycleState resumed
+
+4、back键退出应用： AppLifecycleState inactive--->AppLifecycleState paused
+
+
+```
+class _MyHomePageState extends State<MyHomePage> with WidgetsBindingObserver {
+  AppLifecycleState _lastLifecycleState;
+ 
+  void dispose() {
+    super.dispose();
+    WidgetsBinding.instance.removeObserver(this);
+  }
+ 
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+  }
+ 
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    print(state);
+  }
+ 
+  ...
+}
+```
