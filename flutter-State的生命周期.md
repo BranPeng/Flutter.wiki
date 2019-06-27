@@ -1,3 +1,6 @@
+  
+  ![](https://github.com/BranPeng/Flutter/blob/master/flutter_life1.png)
+
 ### 代码打印这些方法在何时执行
 
 ```
