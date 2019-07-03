@@ -72,3 +72,5 @@ Welcome to the Flutter wiki!
 [flutter-in-action](https://github.com/flutterchina/flutter-in-action)
 
 [flutter_architecture_samples](https://github.com/brianegan/flutter_architecture_samples)
+
+[阿里 Flutter-go 项目拆解笔记](https://www.jianshu.com/p/ed2fe26378a1)
