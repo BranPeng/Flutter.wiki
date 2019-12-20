@@ -74,3 +74,8 @@ Welcome to the Flutter wiki!
 [flutter_architecture_samples](https://github.com/brianegan/flutter_architecture_samples)
 
 [阿里 Flutter-go 项目拆解笔记](https://www.jianshu.com/p/ed2fe26378a1)
+
+[实时渲染不是梦：通过共享内存优化Flutter外接纹理的渲染性能](https://juejin.im/post/5dfae79a518825122c4cae00)
+
+[万万没想到——flutter这样外接纹理](https://juejin.im/post/5b7b9051e51d45388b6aeceb)
+
